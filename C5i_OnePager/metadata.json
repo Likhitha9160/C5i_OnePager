@@ -1,0 +1,5 @@
+{
+  "name": "Resume Intelligence Assistant",
+  "description": "An AI-powered resume enhancer that extracts, optimizes, and transforms resumes into structured presentation-ready formats using Gemini.",
+  "requestFramePermissions": []
+}
